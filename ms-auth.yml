@@ -19,7 +19,7 @@ spring:
         dialect: org.hibernate.dialect.MySQLDialect
 
 jwt:
-  secret: ${JWT_SECRET}
+  secret: RysingFuture2026PatitasSystem
 
 eureka:
   client:
