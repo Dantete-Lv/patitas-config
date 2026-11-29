@@ -43,6 +43,10 @@ spring:
               uri: lb://ms-turno
               predicates:
                 - Path=/api/turnos,/api/turnos/**
+            - id: ms-auth
+              uri: lb://ms-auth
+              predicates: 
+                - Path=/auth/**
 
 eureka:
   client:
@@ -59,3 +63,5 @@ management:
   endpoint:
     gateway:
       access: read-only
+jwt: 
+  secret: RisingFuture2026PatitasSystem
