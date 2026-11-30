@@ -64,4 +64,4 @@ management:
     gateway:
       access: read-only
 jwt: 
-  secret: RisingFuture2026PatitasSystem01
+  secret: RisingFuture2026PatitasSystem0-1
