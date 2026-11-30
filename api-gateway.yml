@@ -60,6 +60,10 @@ management:
     web:
       exposure:
         include: health,info,gateway
+      cors: 
+        allowed-origins: "http://localhost:5500"
+        allowed-methods: 
+          - GET
   endpoint:
     gateway:
       access: read-only
